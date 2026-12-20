@@ -34,7 +34,7 @@ Needs Python 3 with numpy, pandas, scipy, matplotlib (and pytest for tests). The
 
 ## Method in brief
 
-- **Data quality** (`mrp/dq.py`): missing prices, stale marks (same close on 5 consecutive sessions), outlier returns (absolute above 30% and full-sample z-score above 10), position-to-price coverage, duplicate trades, position-versus-cumulative-trades reconciliation, and a cash-plus-inventory ledger reconciliation. Each writes a `dq_results` row with PASS/FAIL, failure count, rows checked and severity.
+- **Data quality** (`mrp/dq.py`): missing prices, stale marks (same close on 5 consecutive sessions), outlier returns (two separate checks: absolute one-day return above 30%, and full-sample z-score above 10), position-to-price coverage, duplicate trades, position-versus-cumulative-trades reconciliation, and a cash-plus-inventory ledger reconciliation. Each writes a `dq_results` row with PASS/FAIL, failure count, rows checked and severity.
 - **Risk** (`mrp/risk.py`): 99% 1-day historical simulation, current positions revalued with the last up to 250 daily returns ending on the report date (no later data). VaR is the k-th worst loss with k = ceil(1% of n), ES the mean of the k worst. Component ES per desk and per symbol sums to total ES; incremental VaR is total VaR minus VaR without the desk. Backtest compares P&L on day t with VaR from day t-1; Kupiec proportion-of-failures test per level.
 - **Limits** (`mrp/limits.py`): hypothetical VaR, gross exposure and single-name concentration limits per desk, plus a TOTAL VaR limit. WARN at 90% utilization, BREACH at 100%, SEVERE at 125%.
 
