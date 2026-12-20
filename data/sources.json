@@ -1,0 +1,144 @@
+{
+  "sources": [
+    {
+      "ticker": "SPY",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/SPY?period1=1735689600&period2=1767225600&interval=1d",
+      "download_date": "2026-12-20T16:41:18.066206+00:00",
+      "status": "downloaded",
+      "raw_file": "data/raw/SPY.json"
+    },
+    {
+      "ticker": "QQQ",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/QQQ?period1=1735689600&period2=1767225600&interval=1d",
+      "download_date": "2026-12-20T16:41:18.683543+00:00",
+      "status": "downloaded",
+      "raw_file": "data/raw/QQQ.json"
+    },
+    {
+      "ticker": "IWM",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/IWM?period1=1735689600&period2=1767225600&interval=1d",
+      "download_date": "2026-12-20T16:41:19.323884+00:00",
+      "status": "downloaded",
+      "raw_file": "data/raw/IWM.json"
+    },
+    {
+      "ticker": "DIA",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/DIA?period1=1735689600&period2=1767225600&interval=1d",
+      "download_date": "2026-12-20T16:41:19.889781+00:00",
+      "status": "downloaded",
+      "raw_file": "data/raw/DIA.json"
+    },
+    {
+      "ticker": "TLT",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/TLT?period1=1735689600&period2=1767225600&interval=1d",
+      "download_date": "2026-12-20T16:41:20.456584+00:00",
+      "status": "downloaded",
+      "raw_file": "data/raw/TLT.json"
+    },
+    {
+      "ticker": "GLD",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/GLD?period1=1735689600&period2=1767225600&interval=1d",
+      "download_date": "2026-12-20T16:41:21.032093+00:00",
+      "status": "downloaded",
+      "raw_file": "data/raw/GLD.json"
+    },
+    {
+      "ticker": "AAPL",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/AAPL?period1=1735689600&period2=1767225600&interval=1d",
+      "download_date": "2026-12-20T16:41:21.575140+00:00",
+      "status": "downloaded",
+      "raw_file": "data/raw/AAPL.json"
+    },
+    {
+      "ticker": "MSFT",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/MSFT?period1=1735689600&period2=1767225600&interval=1d",
+      "download_date": "2026-12-20T16:41:22.154819+00:00",
+      "status": "downloaded",
+      "raw_file": "data/raw/MSFT.json"
+    },
+    {
+      "ticker": "AMZN",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/AMZN?period1=1735689600&period2=1767225600&interval=1d",
+      "download_date": "2026-12-20T16:41:22.715270+00:00",
+      "status": "downloaded",
+      "raw_file": "data/raw/AMZN.json"
+    },
+    {
+      "ticker": "GOOGL",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/GOOGL?period1=1735689600&period2=1767225600&interval=1d",
+      "download_date": "2026-12-20T16:41:23.262900+00:00",
+      "status": "downloaded",
+      "raw_file": "data/raw/GOOGL.json"
+    },
+    {
+      "ticker": "META",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/META?period1=1735689600&period2=1767225600&interval=1d",
+      "download_date": "2026-12-20T16:41:23.941863+00:00",
+      "status": "downloaded",
+      "raw_file": "data/raw/META.json"
+    },
+    {
+      "ticker": "NVDA",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/NVDA?period1=1735689600&period2=1767225600&interval=1d",
+      "download_date": "2026-12-20T16:41:24.596580+00:00",
+      "status": "downloaded",
+      "raw_file": "data/raw/NVDA.json"
+    },
+    {
+      "ticker": "JPM",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/JPM?period1=1735689600&period2=1767225600&interval=1d",
+      "download_date": "2026-12-20T16:41:25.145883+00:00",
+      "status": "downloaded",
+      "raw_file": "data/raw/JPM.json"
+    },
+    {
+      "ticker": "XOM",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/XOM?period1=1735689600&period2=1767225600&interval=1d",
+      "download_date": "2026-12-20T16:41:25.714384+00:00",
+      "status": "downloaded",
+      "raw_file": "data/raw/XOM.json"
+    },
+    {
+      "ticker": "JNJ",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/JNJ?period1=1735689600&period2=1767225600&interval=1d",
+      "download_date": "2026-12-20T16:41:26.305398+00:00",
+      "status": "downloaded",
+      "raw_file": "data/raw/JNJ.json"
+    },
+    {
+      "ticker": "V",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/V?period1=1735689600&period2=1767225600&interval=1d",
+      "download_date": "2026-12-20T16:41:26.896382+00:00",
+      "status": "downloaded",
+      "raw_file": "data/raw/V.json"
+    },
+    {
+      "ticker": "PG",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/PG?period1=1735689600&period2=1767225600&interval=1d",
+      "download_date": "2026-12-20T16:41:27.441056+00:00",
+      "status": "downloaded",
+      "raw_file": "data/raw/PG.json"
+    },
+    {
+      "ticker": "UNH",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/UNH?period1=1735689600&period2=1767225600&interval=1d",
+      "download_date": "2026-12-20T16:41:28.120172+00:00",
+      "status": "downloaded",
+      "raw_file": "data/raw/UNH.json"
+    },
+    {
+      "ticker": "HD",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/HD?period1=1735689600&period2=1767225600&interval=1d",
+      "download_date": "2026-12-20T16:41:28.773773+00:00",
+      "status": "downloaded",
+      "raw_file": "data/raw/HD.json"
+    },
+    {
+      "ticker": "COST",
+      "url": "https://query2.finance.yahoo.com/v8/finance/chart/COST?period1=1735689600&period2=1767225600&interval=1d",
+      "download_date": "2026-12-20T16:41:29.348950+00:00",
+      "status": "downloaded",
+      "raw_file": "data/raw/COST.json"
+    }
+  ]
+}

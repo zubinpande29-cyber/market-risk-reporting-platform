@@ -1,0 +1,9 @@
+run_date,check_name,category,description,status,failure_count,rows_checked,severity,detail
+2026-12-20,missing_prices,completeness,date-symbol cells with no price (or a non-positive price),PASS,0,5000,critical,
+2026-12-20,stale_marks,timeliness,closes identical to the previous 4 sessions (run of 5+),PASS,0,5000,high,
+2026-12-20,outlier_return_abs,validity,|1-day return| > 30%,PASS,0,4980,high,
+2026-12-20,outlier_return_zscore,validity,|z-score of 1-day return| > 10,PASS,0,4980,medium,
+2026-12-20,position_price_coverage,completeness,non-zero positions with no price on the position date,PASS,0,14838,critical,
+2026-12-20,duplicate_trades,uniqueness,"extra trade rows identical on date, desk, symbol, quantity, price and fee",PASS,0,7500,high,
+2026-12-20,position_ledger_recon,reconciliation,desk-symbol-date positions that differ from cumulative trades,PASS,0,15000,critical,
+2026-12-20,cash_inventory_recon,reconciliation,desk-days where cash-plus-inventory equity differs from cumulative position P&L,PASS,0,750,critical,

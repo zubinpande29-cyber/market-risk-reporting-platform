@@ -1,0 +1,69 @@
+{
+  "run_date": "2026-12-20",
+  "latest_session": "2025-12-31",
+  "table_rows": {
+    "desks": 3,
+    "instruments": 20,
+    "prices": 5000,
+    "trades": 7500,
+    "positions": 15000
+  },
+  "dq_checks": 8,
+  "dq_failures": 0,
+  "var_dates": 130,
+  "first_var_date": "2025-06-27",
+  "latest_total_var_99_usd": 77963.77,
+  "latest_total_es_99_usd": 85124.1,
+  "kupiec": [
+    {
+      "level": "Equity",
+      "n_days": 129,
+      "exceptions": 0,
+      "expected_exceptions": 1.29,
+      "kupiec_lr": 2.593,
+      "p_value": 0.1073,
+      "result_5pct": "do not reject at 5%"
+    },
+    {
+      "level": "Macro",
+      "n_days": 129,
+      "exceptions": 2,
+      "expected_exceptions": 1.29,
+      "kupiec_lr": 0.338,
+      "p_value": 0.561,
+      "result_5pct": "do not reject at 5%"
+    },
+    {
+      "level": "RelativeValue",
+      "n_days": 129,
+      "exceptions": 0,
+      "expected_exceptions": 1.29,
+      "kupiec_lr": 2.593,
+      "p_value": 0.1073,
+      "result_5pct": "do not reject at 5%"
+    },
+    {
+      "level": "TOTAL",
+      "n_days": 129,
+      "exceptions": 0,
+      "expected_exceptions": 1.29,
+      "kupiec_lr": 2.593,
+      "p_value": 0.1073,
+      "result_5pct": "do not reject at 5%"
+    }
+  ],
+  "limit_breach_rows": 142,
+  "breach_rows_by_desk_and_type": {
+    "Equity|concentration": 35,
+    "Equity|gross_exposure": 6,
+    "Equity|var_99": 31,
+    "Macro|concentration": 3,
+    "Macro|gross_exposure": 25,
+    "Macro|var_99": 19,
+    "RelativeValue|gross_exposure": 5,
+    "RelativeValue|var_99": 8,
+    "TOTAL|var_99": 10
+  },
+  "severe_rows": 0,
+  "latest_day_breaches": 3
+}

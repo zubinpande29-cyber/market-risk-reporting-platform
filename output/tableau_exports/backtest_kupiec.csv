@@ -1,0 +1,5 @@
+level,n_days,exceptions,expected_exceptions,kupiec_lr,p_value,result_5pct
+Equity,129,0,1.29,2.592987,0.107338,do not reject at 5%
+Macro,129,2,1.29,0.337974,0.561001,do not reject at 5%
+RelativeValue,129,0,1.29,2.592987,0.107338,do not reject at 5%
+TOTAL,129,0,1.29,2.592987,0.107338,do not reject at 5%
